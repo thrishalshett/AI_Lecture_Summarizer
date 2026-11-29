@@ -1,5 +1,5 @@
 AI LECTURE SUMMARIZER
-# YouTube Audio to Text App
+# YouTube lecture videos to Text App
 
 Convert any YouTube video to text using AI.
 
